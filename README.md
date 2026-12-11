@@ -8,6 +8,16 @@ Here we have project screenshot :
 
 I am gonna showing to you how to code a chess game with javascript. in this javascript chess game you can play with computer, flip board and set position . in this code you will learn to use chessboardjs and chess.js library❗️
 
+## First game: what the controls do
+
+| Control | Try it |
+| --- | --- |
+| Play Again | Use it to start a fresh board. |
+| Flip Board | Switch board orientation so you can view the position from either side. |
+| Set Position | Use a FEN position to practice a specific setup instead of starting from the default board. |
+
+Open [`index.html`](index.html) with the repository files together. The page loads jQuery and chess.js from a CDN and chessboard.js from [`js/chessboard-1.0.0.min.js`](js/chessboard-1.0.0.min.js). If the board is blank when offline, check those dependency requests before debugging move logic.
+
 ## Deploy:
 https://chess-game-magamed.netlify.app/
 
