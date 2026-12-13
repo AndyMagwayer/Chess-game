@@ -1,5 +1,12 @@
 
 # Chess-game
+
+## What happens after a move
+
+[script.js](script.js) hands the move to chess.js. An illegal drop snaps back and does not add a history entry. After a legal move the opponent picks a **random legal move** about 250 ms later, so repeat games need not match. The current promotion handler always requests a queen.
+
+To check the flow from the starting board, try moving a pawn three squares (it should snap back), then play `e2–e4`. Expect the legal move and the computer reply in the history. Resetting clears the move list. This is a practice opponent, not a scored chess engine.
+
 Here we have project screenshot :
 
 ![screenshot](https://github.com/AndyMagwayer/Chess-game/blob/main/4-9-23.png)
