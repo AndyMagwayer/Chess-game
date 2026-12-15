@@ -1,3 +1,9 @@
+## Check the board CSS locally
+
+The page loads a separate `css/chessboard-1.0.0.min.css` stylesheet as well as `main.css`. If pieces still move but the layout is wrong, check that the board-specific stylesheet loads before changing the move logic. Serve the project from its root so the asset paths resolve.
+
+**Source to inspect:** [`index.html`](index.html), [`main.css`](main.css), [`script.js`](script.js).
+
 
 # Chess-game
 Here we have project screenshot :
