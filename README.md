@@ -141,3 +141,7 @@ You can use FEN notation to record and share specific chess positions and use th
 | 2026-12-16 03:35 UTC | success | Required files and JavaScript syntax checked |
 | 2026-12-16 18:45 UTC | success | Required files and JavaScript syntax checked |
 | 2026-12-17 14:57 UTC | success | Required files and JavaScript syntax checked |
+
+## Move-history format
+
+[`script.js`](script.js) builds a plain-text history from SAN moves. Odd half-moves get a move number; even half-moves are followed by a dash. The history pane scrolls to the latest move. This display is not a PGN export; use the game state rather than copying the pane if adding a portable export.
