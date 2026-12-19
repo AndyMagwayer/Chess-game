@@ -142,3 +142,11 @@ You can use FEN notation to record and share specific chess positions and use th
 | 2026-12-16 18:45 UTC | success | Required files and JavaScript syntax checked |
 | 2026-12-17 14:57 UTC | success | Required files and JavaScript syntax checked |
 | 2026-12-18 14:48 UTC | success | Required files and JavaScript syntax checked |
+
+## Practice loading a valid FEN
+
+Use **Set Position** with the starting-board FEN below to check the input path. A successful load clears the history; a malformed FEN should show the invalid-notation alert instead. See [script.js](script.js).
+
+```text
+rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1
+```
