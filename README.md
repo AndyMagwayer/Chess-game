@@ -147,3 +147,7 @@ You can use FEN notation to record and share specific chess positions and use th
 | 2026-12-21 17:43 UTC | success | Required files and JavaScript syntax checked |
 | 2026-12-22 15:40 UTC | success | Required files and JavaScript syntax checked |
 | 2026-12-23 15:38 UTC | success | Required files and JavaScript syntax checked |
+
+## Restart during the computer's delayed turn
+
+An accepted human move schedules `makeRandomMove` after 250 ms in [script.js](script.js). `Play Again` resets the board, but does not retain or cancel that timeout. For regression testing, make a legal move and immediately restart; check that the previous game cannot add a move to the new history. An adaptation should cancel pending computer turns when resetting or replacing the position.
