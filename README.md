@@ -148,3 +148,8 @@ You can use FEN notation to record and share specific chess positions and use th
 | 2026-12-22 15:40 UTC | success | Required files and JavaScript syntax checked |
 | 2026-12-23 15:38 UTC | success | Required files and JavaScript syntax checked |
 | 2026-12-24 15:32 UTC | success | Required files and JavaScript syntax checked |
+
+
+## Distinguish draws from checkmate
+
+`makeRandomMove()` in [script.js](script.js) shows the same `Checkmate!` alert for every `game.game_over()` result. That boolean can also represent a draw. When improving the result banner, distinguish checkmate, stalemate and other draw states instead of treating every completed game as a win.
