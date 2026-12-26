@@ -149,3 +149,7 @@ You can use FEN notation to record and share specific chess positions and use th
 | 2026-12-23 15:38 UTC | success | Required files and JavaScript syntax checked |
 | 2026-12-24 15:32 UTC | success | Required files and JavaScript syntax checked |
 | 2026-12-25 15:34 UTC | success | Required files and JavaScript syntax checked |
+
+## Keep the board and history width aligned
+
+The `.board` and `.move-history` rules in [main.css](main.css) both use a fixed 400px width; the enclosing container also adds 2rem padding. On a narrow screen, measure the combined container width before changing the chessboard rendering. Use a shared responsive maximum for the board and history in an adaptation, and recheck the drag target geometry when the board width changes.
