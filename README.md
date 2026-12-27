@@ -150,3 +150,7 @@ You can use FEN notation to record and share specific chess positions and use th
 | 2026-12-24 15:32 UTC | success | Required files and JavaScript syntax checked |
 | 2026-12-25 15:34 UTC | success | Required files and JavaScript syntax checked |
 | 2026-12-26 14:47 UTC | success | Required files and JavaScript syntax checked |
+
+## Starting from a Black-to-move position
+
+The FEN active-color field selects whose turn it is, but `Set Position` in [script.js](script.js) resets `userColor` to `'w'` after a successful load. To reproduce the mismatch, load `rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR b KQkq - 0 1`. Black pieces are blocked by the drag guard, while White moves are illegal for the loaded turn. A position editor should align the player color with the side to move, or explicitly schedule the opponent turn when they differ.
