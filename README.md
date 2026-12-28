@@ -151,3 +151,7 @@ You can use FEN notation to record and share specific chess positions and use th
 | 2026-12-25 15:34 UTC | success | Required files and JavaScript syntax checked |
 | 2026-12-26 14:47 UTC | success | Required files and JavaScript syntax checked |
 | 2026-12-27 15:12 UTC | success | Required files and JavaScript syntax checked |
+
+## Check automatic promotion
+
+The `onDrop()` handler in [script.js](script.js) passes `promotion: 'q'` to Chess.js. A pawn reaching the final rank is therefore configured to become a queen; this demo does not display a selection dialog. Keep that behavior in mind when testing positions where choosing a rook, bishop or knight would matter.
