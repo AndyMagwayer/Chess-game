@@ -152,3 +152,7 @@ You can use FEN notation to record and share specific chess positions and use th
 | 2026-12-26 14:47 UTC | success | Required files and JavaScript syntax checked |
 | 2026-12-27 15:12 UTC | success | Required files and JavaScript syntax checked |
 | 2026-12-28 18:47 UTC | success | Required files and JavaScript syntax checked |
+
+## Preserve move numbering when loading a middle-game position
+
+After a successful FEN load, [script.js](script.js) resets `moveCount` to 1 regardless of the FEN fullmove number. Loading the README’s existing position (fullmove 4) will therefore start the local history display at move 1. If extending this as a position-analysis tool, distinguish the local move count from the starting FEN’s move number.
