@@ -153,3 +153,7 @@ You can use FEN notation to record and share specific chess positions and use th
 | 2026-12-27 15:12 UTC | success | Required files and JavaScript syntax checked |
 | 2026-12-28 18:47 UTC | success | Required files and JavaScript syntax checked |
 | 2026-12-29 16:19 UTC | success | Required files and JavaScript syntax checked |
+
+## Expose the latest move without announcing the whole history
+
+The `#move-history` in [index.html](index.html) is a scrolling plain-text div. Each move in [script.js](script.js) appends to its entire `textContent` and scrolls to the bottom. If adding accessible game feedback, use a separate live status for the most recent move while retaining the complete move list for review, instead of announcing the entire history after every turn.
