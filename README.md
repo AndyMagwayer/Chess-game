@@ -154,3 +154,7 @@ You can use FEN notation to record and share specific chess positions and use th
 | 2026-12-28 18:47 UTC | success | Required files and JavaScript syntax checked |
 | 2026-12-29 16:19 UTC | success | Required files and JavaScript syntax checked |
 | 2026-12-30 15:54 UTC | success | Required files and JavaScript syntax checked |
+
+## Reset the board orientation as well as the player color
+
+In [script.js](script.js), `Play Again` calls `game.reset()` and `board.start()` and sets `userColor` to White, but does not explicitly reset the board orientation. Test a restart after using Flip Board and compare which side is at the bottom with which color can be dragged. An adaptation should deliberately restore the initial orientation or keep the chosen orientation and set the player/turn state consistently.
