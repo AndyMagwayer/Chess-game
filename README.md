@@ -155,3 +155,7 @@ You can use FEN notation to record and share specific chess positions and use th
 | 2026-12-29 16:19 UTC | success | Required files and JavaScript syntax checked |
 | 2026-12-30 15:54 UTC | success | Required files and JavaScript syntax checked |
 | 2026-12-31 16:09 UTC | success | Required files and JavaScript syntax checked |
+
+## Provide a non-drag path for legal moves
+
+The board configuration in [script.js](script.js) enables `draggable` and sends moves to Chess.js from `onDrop(source, target)`. The [entry page](index.html) has buttons for restarting, setting a FEN and flipping the board, but no keyboard move-entry control. For an accessible adaptation, offer a labeled source/destination or move-notation input that uses the same legality checks and turn updates; test making `e2–e4` without dragging a piece.
