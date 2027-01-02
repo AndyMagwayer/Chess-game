@@ -156,3 +156,7 @@ You can use FEN notation to record and share specific chess positions and use th
 | 2026-12-30 15:54 UTC | success | Required files and JavaScript syntax checked |
 | 2026-12-31 16:09 UTC | success | Required files and JavaScript syntax checked |
 | 2027-01-01 16:29 UTC | success | Required files and JavaScript syntax checked |
+
+## Check completion after the opponent's move
+
+In [script.js](script.js), `makeRandomMove()` checks `game.game_over()` before applying a move, not afterward. If the random opponent makes a terminal move, `onDragStart()` rejects further drags, but the call that ended the game does not announce completion. A future result handler should evaluate the chess state after either side's accepted move and publish the result once. For a regression check, use a deterministic opponent move in a test fixture that ends a game; confirm that the board, move history, and completion message agree immediately afterwards. This is a source-level observation, not a tested playthrough.
